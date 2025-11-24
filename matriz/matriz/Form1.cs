@@ -25,24 +25,27 @@ namespace matriz
             x2 = new Matriz();
         }
 
-        //CARGAR/DESCARGAR
+        //CARGAR/DESCARGAR =======================================================================================================
         private void cargarToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+            //CARGAR
             x1.cargar(int.Parse(textBox1.Text), int.Parse(textBox2.Text), int.Parse(textBox3.Text), int.Parse(textBox4.Text));
             textBox5.Text = x1.descargar();
         }
 
         private void descargarToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+           //DESCARGAR
             textBox5.Text = x1.descargar();
         }
 
-        // EXAMEN
+        // EXAMEN LLAMADAS =======================================================================================================
 
         //PREGUNTA 1
 
         private void pregunta1ToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            //Llamada del ejercicio 1
             x1.ejercicio1(int.Parse(textBox1.Text), int.Parse(textBox2.Text), int.Parse(textBox3.Text), int.Parse(textBox4.Text));
             textBox6.Text = x1.descargar();
         }
@@ -50,7 +53,9 @@ namespace matriz
         //PREGUNTA 2
         private void pregunta2ToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            //Llamada del ejercicio 1
 
         }
     }
 }
+
